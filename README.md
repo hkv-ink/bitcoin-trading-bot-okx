@@ -1,4 +1,4 @@
-# MountAlpha 阿尔法峰 比特币自动交易软件（欧易版）
+# 欧易 OKX 比特币自动交易软件（Windows 中文版）— MountAlpha 阿尔法峰
 
 **MountAlpha OKX Edition** 是面向 OKX 欧易 USDT 永续合约的 Windows 中文自动交易软件，支持比特币（BTC）和以太坊（ETH）。客户端包含模拟账户、独立实盘控制、持仓与订单记录，以及加密客服和文件传输。
 
@@ -33,6 +33,13 @@
 **下载包里有账户数据吗？** 不包含使用者的 API 密钥或交易账本。请勿在 GitHub Issues 或客服聊天中发送密钥、密码或验证码。
 
 **历史回测或模拟结果能代表实盘收益吗？** 不能。杠杆交易可能造成重大损失，模拟不等于实际成交。使用前请确认所在地区许可本软件相关用途和交易产品。MountAlpha 不是 OKX 欧易官方产品。
+
+## 其他交易所版本
+
+- [Binance 币安英文版](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/)：Windows 英文自动交易客户端。
+- [EasiCoin 分析大师](https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/)：Windows 中文 EasiCoin 永续合约自动交易客户端。
+
+各版本的交易所账户、设置和授权相互独立。请选择对应版本，并确认当地允许相关软件和交易用途。
 
 ## 联系支持
 
