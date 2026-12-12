@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比特币与以太坊量化策略回测｜BTC、ETH 收益与最大回撤 | MountAlpha</title>
+<meta name="description" content="用同一时段比较 BTC、ETH、BNB、DOGE 永续合约策略的复合年化收益与最大回撤。查看 3 倍杠杆历史模拟的手续费、风险假设和可下载数据。">
+<link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">
+<link rel="alternate" hreflang="zh-CN" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">
+<link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">
+<meta property="og:title" content="比特币与以太坊量化策略回测｜BTC、ETH 收益与最大回撤">
+<meta property="og:description" content="用同一时段比较 BTC、ETH、BNB、DOGE 永续合约策略的复合年化收益与最大回撤。查看 3 倍杠杆历史模拟的手续费、风险假设和可下载数据。">
+<meta property="og:url" content="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">
+<link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/site.css">
+<link rel="icon" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">
+<style>
+.panel{background:#e8f2ec;padding:1rem;border-radius:.6rem;margin:1rem 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:.7rem}
+.stats strong{display:block;font-size:1.35rem;color:#154e41}
+.stats div:last-child strong,td:last-child{color:#903b23}
+table{font-variant-numeric:tabular-nums}td,th{padding:.55rem .25rem;text-align:right}th:first-child{text-align:left}
+td:last-child{background:linear-gradient(to right,#f7e3da var(--dd),transparent var(--dd))}
+@media(max-width:490px){table{font-size:.81rem}td,th{padding:.55rem .1rem}h1{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/"><img src="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg" alt="">MountAlpha</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">English</a></div></header>
+<main class="wrap">
+<p class="edition">策略研究 · 历史模拟 &nbsp; / &nbsp; 2026-12-12</p>
+<h1>比特币与以太坊交易策略回测</h1>
+<p>在同一段历史行情中，以太坊策略的复合年化收益比比特币高 29.49 个百分点，最大回撤也多了 5.99 个百分点。以太坊账户曾从高点跌去一半以上。</p>
+<p><b>3 倍杠杆历史模拟，未模拟强平。以下数字不代表实盘收益。</b></p>
+<section><h2>四币永续合约策略对比</h2>
+<p>每币初始资金 1,000 USDT。按世界协调时间，从 2020 年 10 月 9 日起，至 2026 年 9 月 1 日零时止，不含截止时刻。</p>
+<table><thead><tr><th scope="col">币种</th><th scope="col">期末 USDT</th><th scope="col">复合年化</th><th scope="col">最大回撤</th></tr></thead>
+<tbody><tr><th scope="row">BTC</th><td>32,990.48</td><td>80.96%</td><td style="--dd:45.46%">45.46%</td></tr>
+<tr><th scope="row">ETH</th><td>80,329.03</td><td>110.45%</td><td style="--dd:51.45%">51.45%</td></tr>
+<tr><th scope="row">BNB</th><td>38,479.05</td><td>85.75%</td><td style="--dd:47.78%">47.78%</td></tr>
+<tr><th scope="row">DOGE</th><td>98,432.25</td><td>117.83%</td><td style="--dd:50.31%">50.31%</td></tr></tbody></table>
+<div class="panel"><h2>四币合计 · 初始 4,000 USDT</h2>
+<div class="stats"><div>期末 USDT<strong>250,230.81</strong></div><div>累计收益<strong>+6,155.77%</strong></div><div>复合年化<strong>101.71%</strong></div><div>最大回撤<strong>30.71%</strong></div></div></div>
+<p>各账户独立使用保证金，期间不再平衡。最大盯市回撤指计入浮动盈亏后，账户从此前高点到随后低点的最大跌幅。组合按同一时刻的四个账户权益加总计算，各币高低点可能出现在不同日期，因此不能把单币回撤直接平均。</p>
+<a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/results.csv" download>下载四币及组合回测汇总表（CSV）</a></section>
+<section><h2>怎样判断一套比特币交易策略好不好？</h2>
+<p>先看能否承受回撤。假设比特币账户在高点有 10,000 USDT，按表中 45.46% 的回撤计算，低点只剩 5,454 USDT。再比较相同时间、杠杆和费用下的收益。本次没有设置买入持有对照，也没有证明哪套策略未来最好。</p>
+<h2>回测扣除了哪些费用？</h2>
+<p>已扣除原模型手续费，未计实际资金费率、额外滑点、市场冲击和交易所强制平仓。实盘可能提前被强平，损失可能超过表中回撤。</p>
+<h2>数据如何核对？</h2>
+<p>本页整理自此前的内部回测摘要，未重新运行策略。基准编号为  SV_BASELINE_LOCAL_001。按项目记录，两次计算在共同计分区间的 620,064 个账户权益点和 2,692 笔平仓记录全部匹配。核对只说明该区间计算可重复，本页未做独立审计，也未证明在新行情中有效。</p></section>
+<section><h2>了解 MountAlpha 阿尔法峰，先试模拟交易</h2>
+<p>本报告展示策略研究结果。各版本支持的币种和成交条件可能不同，四币组合不代表任一安装包的默认配置。请先核对版本、授权服务和当地使用条件。</p>
+<div class="links"><a class="download" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/">欧易中文版安装与模拟指南</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/">币安英文版</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/">EasiCoin 分析大师</a></div></section>
+</main></body></html>

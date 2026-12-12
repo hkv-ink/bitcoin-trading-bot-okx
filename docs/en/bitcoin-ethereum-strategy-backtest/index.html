@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitcoin & Ethereum Trading Strategy Backtest | Returns and Drawdowns | MountAlpha</title>
+<meta name="description" content="Compare Bitcoin, Ethereum, BNB and DOGE perpetual futures strategies over 2020–2026. Review 3× simulated returns, drawdowns and fee assumptions. Download the data.">
+<link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">
+<link rel="alternate" hreflang="zh-CN" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">
+<link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">
+<meta property="og:title" content="Bitcoin & Ethereum Trading Strategy Backtest | Returns and Drawdowns">
+<meta property="og:description" content="Compare Bitcoin, Ethereum, BNB and DOGE perpetual futures strategies over 2020–2026. Review 3× simulated returns, drawdowns and fee assumptions. Download the data.">
+<meta property="og:url" content="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">
+<link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/site.css">
+<link rel="icon" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">
+<style>
+.panel{background:#e8f2ec;padding:1rem;border-radius:.6rem;margin:1rem 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:.7rem}
+.stats strong{display:block;font-size:1.35rem;color:#154e41}
+.stats div:last-child strong,td:last-child{color:#903b23}
+table{font-variant-numeric:tabular-nums}td,th{padding:.55rem .25rem;text-align:right}th:first-child{text-align:left}
+td:last-child{background:linear-gradient(to right,#f7e3da var(--dd),transparent var(--dd))}
+@media(max-width:490px){table{font-size:.81rem}td,th{padding:.55rem .1rem}h1{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/"><img src="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg" alt="">MountAlpha</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">简体中文</a></div></header>
+<main class="wrap">
+<p class="edition">Strategy research · Historical simulation &nbsp; / &nbsp; 2026-12-12</p>
+<h1>Bitcoin and Ethereum trading strategy backtest</h1>
+<p>Ethereum’s compound annual return exceeded Bitcoin’s by 29.49 percentage points. Its maximum drawdown was also 5.99 points deeper, wiping out more than half the account value from its peak.</p>
+<p><b>Hypothetical 3× results exclude liquidation. These figures do not represent live returns.</b></p>
+<section><h2>Perpetual futures strategy comparison</h2>
+<p>Each market started with 1,000 USDT. The test ran from 9 October 2020 until 00:00 UTC on 1 September 2026, excluding that endpoint.</p>
+<table><thead><tr><th scope="col">Asset</th><th scope="col">End USDT</th><th scope="col">CAGR</th><th scope="col">Max drawdown</th></tr></thead>
+<tbody><tr><th scope="row">BTC</th><td>32,990.48</td><td>80.96%</td><td style="--dd:45.46%">45.46%</td></tr>
+<tr><th scope="row">ETH</th><td>80,329.03</td><td>110.45%</td><td style="--dd:51.45%">51.45%</td></tr>
+<tr><th scope="row">BNB</th><td>38,479.05</td><td>85.75%</td><td style="--dd:47.78%">47.78%</td></tr>
+<tr><th scope="row">DOGE</th><td>98,432.25</td><td>117.83%</td><td style="--dd:50.31%">50.31%</td></tr></tbody></table>
+<div class="panel"><h2>All four accounts · 4,000 USDT starting balance</h2>
+<div class="stats"><div>End USDT<strong>250,230.81</strong></div><div>Total return<strong>+6,155.77%</strong></div><div>CAGR<strong>101.71%</strong></div><div>Max drawdown<strong>30.71%</strong></div></div></div>
+<p>Accounts used separate margin with no rebalancing. Maximum drawdown measures the largest fall from a previous peak, including open gains and losses. The portfolio sums all four balances at each observation. Their peaks and troughs can occur at different times, so averaging individual drawdowns gives the wrong result.</p>
+<a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/results.csv" download>Download the backtest summary (CSV)</a></section>
+<section><h2>What makes a good Bitcoin trading strategy?</h2>
+<p>Start with the downside. A 45.46% drawdown would take a Bitcoin account from a 10,000 USDT peak to 5,454 USDT. Compare returns only over matching dates, leverage and costs. This test included no buy-and-hold comparison and cannot identify the best future strategy.</p>
+<h2>Which costs did the backtest include?</h2>
+<p>The model deducted trading fees but omitted actual funding, extra slippage, market impact and exchange liquidation. Liquidation could end a live position early. Losses could exceed these drawdowns.</p>
+<h2>How were the results checked?</h2>
+<p>This page summarizes an earlier run of internal benchmark SV_BASELINE_LOCAL_001. The project reported matching 620,064 equity observations and 2,692 closed trades across two runs over the common scoring window. This checks repeatability for that period only. This summary provides neither an independent audit nor evidence of out-of-sample performance.</p></section>
+<section><h2>Explore MountAlpha paper trading for Windows</h2>
+<p>These results describe strategy research. Markets and execution vary by edition. The four-account test does not describe a default installation. Check availability, licensing and local eligibility first.</p>
+<div class="links"><a class="download" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/">Binance download and paper trading guide</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/">OKX 中文版</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/">EasiCoin 分析大师</a></div></section>
+</main></body></html>

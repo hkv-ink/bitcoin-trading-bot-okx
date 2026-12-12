@@ -2,6 +2,10 @@
 
 **MountAlpha OKX Edition** 是面向 OKX 欧易 USDT 永续合约的 Windows 中文自动交易软件，支持比特币（BTC）和以太坊（ETH）。客户端包含模拟账户、独立实盘控制、持仓与订单记录，以及加密客服和文件传输。
 
+## [比特币与以太坊量化交易策略回测](https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/)
+
+2020–2026 年 3 倍杠杆历史模拟中，BTC 最大回撤为 45.46%，ETH 为 51.45%。试用前可先查看收益、费用和回测局限。
+
 ## Windows 下载
 
 [中文下载与安装指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/)

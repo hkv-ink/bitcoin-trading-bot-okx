@@ -1,0 +1,6 @@
+asset,start_usdt,end_usdt,cagr_pct,max_mtm_drawdown_pct,leverage,start_utc,end_exclusive_utc,model_fees_included,excluded
+BTC,1000,32990.48,80.96,45.46,3,2020-10-09,2026-09-01,yes,funding / extra slippage / market impact / liquidation
+ETH,1000,80329.03,110.45,51.45,3,2020-10-09,2026-09-01,yes,funding / extra slippage / market impact / liquidation
+BNB,1000,38479.05,85.75,47.78,3,2020-10-09,2026-09-01,yes,funding / extra slippage / market impact / liquidation
+DOGE,1000,98432.25,117.83,50.31,3,2020-10-09,2026-09-01,yes,funding / extra slippage / market impact / liquidation
+Total,4000,250230.81,101.71,30.71,3,2020-10-09,2026-09-01,yes,funding / extra slippage / market impact / liquidation
