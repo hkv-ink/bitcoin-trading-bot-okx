@@ -18,6 +18,8 @@
 
 以上为历史模拟，已扣交易手续费，未计资金费、额外滑点、市场冲击和强平。回测结果不代表实盘收益。
 
+**欧易版支持 SOL、XRP 等其他币种吗？** 目前只支持 BTC 和 ETH。 [查看 20 个币种的支持范围与回测对照](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-trading-bot-coin-support/)
+
 ## Windows 下载
 
 [中文下载与安装指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/)
