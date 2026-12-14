@@ -1,29 +1,36 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>比特币和以太坊趋势策略：胜率、盈亏比与入场风险 | MountAlpha</title><meta name="description" content="策略跟随上涨或下跌趋势，方向不利时用止损限制损失，走势延续时用移动止盈保留获利空间。价格反复掉头时可能连续止损。">
+<title>比特币与以太坊趋势策略：近六年收益与回撤 | MountAlpha</title><meta name="description" content="策略在窄幅震荡时较少出手，趋势延续时用移动止盈跟随行情。近六年回测中，四币盈利单的平均收益率约为亏损单平均亏损率的 1.78 倍。">
 <link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/trend-following-strategy/"><link rel="alternate" hreflang="zh-CN" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/trend-following-strategy/"><link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/trend-following-strategy/">
 <link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/site.css"><link rel="icon" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">
-<style>h1{max-width:36ch}.scroll{overflow:auto;margin:1rem 0}table{font-variant-numeric:tabular-nums}th,td{text-align:right;vertical-align:bottom;padding:.55rem .3rem}td{white-space:nowrap}th:first-child{text-align:left}.note{background:#e8f2ec;padding:1rem;border-radius:.6rem}h2{line-height:1.4}summary{cursor:pointer;color:#145848;font-weight:650}details{margin:1rem 0} @media(max-width:530px){table{font-size:.82rem}th,td{padding:.5rem .15rem}}</style></head>
+<style>h1{max-width:36ch}.scroll{overflow:auto;margin:1rem 0}table{font-variant-numeric:tabular-nums}th,td{text-align:right;vertical-align:bottom;padding:.55rem .3rem}td{white-space:nowrap}th:first-child{text-align:left}.note{background:#e8f2ec;padding:1rem;border-radius:.6rem}h2{line-height:1.4}summary{cursor:pointer;color:#145848;font-weight:650}details{margin:1rem 0} @media(max-width:530px){table{font-size:.82rem}th,td{padding:.5rem .15rem}}details{border-top:1px solid #d8e1da;padding-top:.8rem}details[open] summary{margin-bottom:.8rem}.overview tbody tr:last-child{background:#e8f2ec;font-weight:700}.overview th{line-height:1.4}.overview td{font-weight:600}.overview td:nth-child(2){color:#145848} </style></head>
 <body><header><div class="wrap"><a class="brand" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/"><img alt="" src="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">MountAlpha</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/trend-following-strategy/">English</a></div></header>
-<main class="wrap"><p class="edition">2026-12-14 · 使用指南</p><h1>比特币和以太坊趋势策略：胜率、盈亏比与入场风险</h1>
-<p>策略跟随上涨或下跌趋势，方向不利时用止损限制损失，走势延续时用移动止盈保留获利空间。价格反复掉头时可能连续止损。</p><p class="note">BTC 和 ETH 在这段回测中的胜率分别为 44.42% 和 43.08%，最长分别连续亏损 9 笔和 7 笔。最大回撤从账户高点计算，个人盈亏取决于入场时间。</p>
-<p>以下为 2020 年 10 月 9 日至 2026 年 8 月 31 日的历史模拟，采用 3 倍杠杆，每币初始 1,000 USDT。软件列出的交易品种为 BTC、ETH。BNB、DOGE 只用于对比研究。</p>
-<section><h2>什么行情容易赚钱，什么行情容易亏损？</h2>
-<p>按策略设计，窄幅横盘时较少开仓。价格向一个方向持续走，做多有机会抓住上涨，做空有机会抓住下跌。盈利后不设固定止盈目标，退出线随有利走势移动，所以平仓前可能先回吐部分浮盈。</p>
-<p>最需要留意的是价格刚突破就掉头，反复触发开仓和止损。即使涨跌幅度很大，方向反复也可能亏损。策略设有明确止损，但跳价、滑点或执行中断可能使损失超过预期。少数交易也会因持仓时间到限退出。</p>
-<p>以上是策略设计思路。未按行情类型分别统计胜率。</p></section>
-<section><h2>胜率不到一半，为什么历史回测仍然盈利？</h2>
-<p>四币合计平仓 2,692 笔，盈利 1,172 笔，亏损 1,520 笔。按单笔收益率计算，平均每笔盈利的幅度约为平均每笔亏损幅度的 1.78 倍。这段历史中，较大的盈利足以覆盖较多的小亏。未来能否覆盖、需要多久，都不确定。</p>
+<main class="wrap"><p class="edition">2026-12-14 · 使用指南</p><h1>比特币与以太坊趋势策略：近六年收益与回撤</h1>
+<p>行情走反时，按预设规则止损。趋势走对时，不急着在固定目标价平仓，而是让退出价跟着行情移动，尽量多留住一段趋势带来的利润。</p>
+<p class="edition">2020 年 10 月 9 日至 2026 年 8 月 31 日 · 3 倍杠杆历史模拟</p>
+<div class="scroll"><table class="overview"><thead><tr><th scope="col">币种</th><th scope="col">累计收益率</th><th scope="col">复合年化</th><th scope="col">最大回撤</th></tr></thead><tbody>
+<tr><th scope="row">BTC</th><td>+3,199.05%</td><td>80.96%</td><td>45.46%</td></tr>
+<tr><th scope="row">ETH</th><td>+7,932.90%</td><td>110.45%</td><td>51.45%</td></tr>
+<tr><th scope="row">四币组合</th><td>+6,155.77%</td><td>101.71%</td><td>30.71%</td></tr></tbody></table></div>
+<p>软件支持 BTC 和 ETH。四币组合另含 BNB 和 DOGE，仅供研究。每币起始 1,000 USDT，四个独立账户合计从 4,000 增至 250,230.81 USDT。</p>
+<p>回测已扣交易手续费，未计实际资金费、额外滑点、市场冲击和强平。历史结果不保证未来收益。</p>
+<section><h2>为什么赢的次数少，回测仍能盈利？</h2>
+<p>四币合计胜率为 43.54%。关键在于每次赚多少、亏多少。盈利单平均赚 6.69%，亏损单平均亏 3.75%。在这段历史里，抓住持续趋势带来的较大盈利，覆盖了更多次的小额亏损。</p>
+<p>按策略设计，窄幅横盘时开仓较少。持续上涨可以做多，持续下跌可以做空。最难应对的是刚突破就掉头、来回扫过止损线的行情。即使波动很大，也可能连续亏损。</p></section>
+<section><h2>刚开始出现浮亏，怎么看？</h2>
+<p>持仓还没平掉时，账面盈亏会随价格变动。短期浮亏并不罕见，触发止损后就会形成实际亏损。后续若抓到持续趋势，盈利有机会覆盖前面的损失，但恢复时间没有保证。</p>
+<p class="note"><strong>最大回撤看的是从高点跌了多少。本金盈亏看的是和入场时相比，还剩多少。</strong></p>
+<p>假设投入 1,000 USDT，期间没有追加或取款。账户先涨到 3,000，再回落到 1,500，从高点回撤了 50%，此时仍赚 500。如果刚入场就从 1,000 降到 500，同样回撤 50%，这时本金亏了 500。</p>
+<p>上表记录的是近六年里最深的一次高点到低点的跌幅，计入持仓浮盈浮亏。入场时间不同，实际经历也不同。已有利润可以缓冲下跌，止损也有助于限制单笔损失，但都不能保证本金安全。</p></section>
+<section><h2>想进一步看数据？</h2>
+<details><summary>四个币种的胜率、平均盈亏与连续亏损</summary>
 <div class="scroll"><table><thead><tr><th scope="col">币种</th><th scope="col">平仓笔数</th><th scope="col">胜率</th><th scope="col">盈利单平均</th><th scope="col">亏损单平均</th></tr></thead><tbody><tr><th scope="row">BTC</th><td>565</td><td>44.42%</td><td>+6.25%</td><td>−3.57%</td></tr>
 <tr><th scope="row">ETH</th><td>571</td><td>43.08%</td><td>+8.14%</td><td>−4.35%</td></tr>
 <tr><th scope="row">BNB</th><td>863</td><td>42.87%</td><td>+5.16%</td><td>−2.93%</td></tr>
 <tr><th scope="row">DOGE</th><td>693</td><td>44.01%</td><td>+7.73%</td><td>−4.45%</td></tr>
 <tr><th scope="row">合计</th><td>2692</td><td>43.54%</td><td>+6.69%</td><td>−3.75%</td></tr></tbody></table></div>
-<p>每笔净盈亏除以该笔交易前的已平仓账户权益，再分别对盈利单和亏损单取平均。合计按交易笔数统计。这里只合并交易记录，合计胜率不等于组合盈利天数占比。</p></section>
-<section><h2>最大回撤超过 50%，入场就会亏一半吗？</h2>
-<p>全期最大回撤取近六年中从某一高点到随后低点最深的一次跌幅，包含持仓浮盈浮亏。BTC 为 45.46%，ETH 为 51.45%，四币组合为 30.71%。这几个数字既不说明发生了几次，也不限定未来最大损失。</p>
-<p>以 1,000 USDT 入场为例，先涨到 3,000 再跌到 1,500，回撤 50%，仍赚 500。如果入场后直接跌到 500，同样回撤 50%，却亏了 500。前期利润能缓冲一部分下跌，不能保证本金安全。</p></section>
-<section><h2>换一个起点，往后看 90 天会怎样？</h2>
+<p>每笔净盈亏除以该笔交易前的已平仓账户权益，再分别对盈利单和亏损单取平均。合计按交易笔数统计。这里只合并交易记录，合计胜率不等于组合盈利天数占比。</p><p>BTC 最长连续亏损 9 笔，ETH 为 7 笔。少数交易因达到持仓时限退出。实际成交可能因跳价、滑点或执行中断偏离止损价。未按行情类型分别统计胜率。</p></details>
+<details><summary>从不同日期开始观察，接下来的 90 天怎样？</summary>
 <p>把原回测每天结束时的账户权益当作起点，观察随后 90 个日末，共有 2,063 个可完整观察的起点。表中跌幅都相对于各自的起点。</p>
 <div class="scroll"><table><thead><tr><th scope="col">账户</th><th scope="col">曾低于起点</th><th scope="col">曾跌至少 10%</th><th scope="col">曾跌至少 20%</th><th scope="col">第 90 天仍低于起点</th></tr></thead><tbody><tr><th scope="row">BTC</th><td>85.80%</td><td>36.65%</td><td>16.43%</td><td>25.74%</td></tr>
 <tr><th scope="row">ETH</th><td>82.11%</td><td>41.54%</td><td>15.61%</td><td>31.80%</td></tr>
@@ -32,6 +39,7 @@
 <tr><th scope="row">组合</th><td>89.29%</td><td>17.79%</td><td>1.21%</td><td>17.79%</td></tr></tbody></table></div>
 <p>例如，BTC 有 1,770 个观察期曾低于起点，其中 339 个曾跌至少 20%。到第 90 天，有 531 个仍低于起点。短暂浮亏比大幅下跌更常见，但也有亏损持续较久的情况。</p>
 <p class="note">这是原账户连续运行时的历史观察。相邻观察期重叠，可能多次包含同一轮下跌。没有在每个起点重新空仓启动，也看不到日内最低点。组合沿用原账户当时的资金比例。这些比例不能当作新用户的亏损概率。</p>
-<details><summary>同一轮下跌只算一次，近六年有几次？</summary><p>以日末权益从高点下跌、恢复到该高点后才重新计数，期末未恢复的一轮也计入。跌幅达到 20% 的回撤，BTC 有 5 轮，ETH 有 9 轮，四币组合有 3 轮。日末统计会漏掉日内波动，全期最大回撤仍以更高频的原回测为准。</p></details><details><summary>按年度看，组合表现如何？</summary><p>回测覆盖的完整自然年只有 2021 至 2025 年。四币组合这五年的收益率依次为 +167.87%、+167.03%、+1.67%、+79.37% 和 +119.72%。单币表现有差异，例如 BTC 在 2021 年亏损 6.78%。2020 年和 2026 年只覆盖部分月份。全年盈利也可能经历较大回撤。</p></details>
-</section><section><h2>回测范围与使用限制</h2><p>逐笔及日末统计取自同策略、同区间的 3 倍回放记录，已核对四币期末权益与平仓总数。手续费已扣，未计实际资金费、额外滑点、市场冲击及交易所强平。历史模拟不能保证实盘盈利。</p>
+</details><details><summary>同一轮下跌只算一次，近六年有几次？</summary><p>以日末权益从高点下跌、恢复到该高点后才重新计数，期末未恢复的一轮也计入。跌幅达到 20% 的回撤，BTC 有 5 轮，ETH 有 9 轮，四币组合有 3 轮。日末统计会漏掉日内波动，全期最大回撤仍以更高频的原回测为准。</p></details><details><summary>按年度看，组合表现如何？</summary><p>回测覆盖的完整自然年只有 2021 至 2025 年。四币组合这五年的收益率依次为 +167.87%、+167.03%、+1.67%、+79.37% 和 +119.72%。单币表现有差异，例如 BTC 在 2021 年亏损 6.78%。2020 年和 2026 年只覆盖部分月份。全年盈利也可能经历较大回撤。</p></details>
+</section>
+<section><h2>回测范围与使用限制</h2><p>逐笔及日末统计取自同策略、同区间的 3 倍回放记录，已核对四币期末权益与平仓总数。手续费已扣，未计实际资金费、额外滑点、市场冲击及交易所强平。历史模拟不能保证实盘盈利。</p>
 <div class="links"><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">完整回测与费用说明</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/windows-crypto-paper-trading/">模拟交易指南</a></div></section></main></body></html>

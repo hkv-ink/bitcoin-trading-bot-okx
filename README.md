@@ -20,9 +20,11 @@
 
 **欧易版支持 SOL、XRP 等其他币种吗？** 目前只支持 BTC 和 ETH。 [查看 20 个币种的支持范围与回测对照](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-trading-bot-coin-support/)
 
-**[使用前先读：策略如何盈利，什么时候容易亏损？](https://hkv-ink.github.io/bitcoin-trading-bot-okx/trend-following-strategy/)**
+**[趋势策略怎么赚钱？刚开始有浮亏，怎么看？](https://hkv-ink.github.io/bitcoin-trading-bot-okx/trend-following-strategy/)**
 
-策略跟随上涨或下跌趋势，方向不利时用止损限制损失，走势延续时用移动止盈保留获利空间。价格反复掉头时可能连续止损。 BTC 和 ETH 在这段回测中的胜率分别为 44.42% 和 43.08%，最长分别连续亏损 9 笔和 7 笔。最大回撤从账户高点计算，个人盈亏取决于入场时间。
+策略在窄幅震荡时较少出手，趋势延续时用移动止盈跟随行情。近六年回测中，四币盈利单的平均收益率约为亏损单平均亏损率的 1.78 倍。
+
+刚开始出现短期浮亏并不罕见。上表的最大回撤从账户高点算起，可能只是回吐部分利润，也可能亏到本金。反复震荡时可能连续止损，恢复需要多久无法预知。
 
 [策略收益与回撤说明](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/) · [电脑版模拟交易与软件选择指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/windows-crypto-paper-trading/)
 
