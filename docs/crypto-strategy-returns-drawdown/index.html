@@ -1,35 +1,19 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>比特币与以太坊策略收益怎么看？最大回撤与回本计算器 | MountAlpha</title><meta name="description" content="用 BTC、ETH 和四币组合历史回撤试算剩余资金与恢复涨幅，读懂累计收益率和复合年化收益率。">
+<title>比特币与以太坊策略收益怎么看？最大回撤和本金盈亏的区别 | MountAlpha</title><meta name="description" content="用不同入场时间的例子解释最大回撤、初始本金盈亏和复合年化收益率。">
 <link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/"><link rel="alternate" hreflang="zh-CN" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/"><link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/">
 <link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/site.css"><link rel="icon" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">
-<style>button,input{font:inherit;color:inherit;border:1px solid #819b91;border-radius:.4rem;background:white;padding:.4rem}button,.check{cursor:pointer}button:hover,button:focus,.check{background:#eef4ef}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;margin:1rem 0}.fields input{display:block;width:100%}output,.check{display:block;padding:.8rem;margin-bottom:.6rem;border-radius:.5rem}output{background:#103e33;color:white;font-weight:650}output:empty{display:none}input{accent-color:#145848}td,th{padding:.5rem .24rem}h1{max-width:36ch}</style></head>
+<style>h1{max-width:36ch}</style></head>
 <body><header><div class="wrap"><a class="brand" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/"><img alt="" src="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">MountAlpha</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/">English</a></div></header>
-<main class="wrap"><p class="edition">2026-12-14 · 使用指南</p><h1>比特币与以太坊策略收益怎么看？最大回撤与回本计算器</h1>
-<p>同一段行情里，比特币策略的复合年化收益率为 80.96%，以太坊为 110.45%。如果账户都曾达到 10,000 USDT，分别经历回测中的最大回撤后，还剩多少钱？</p>
-<section id="calculator"><h2>最大回撤与回本涨幅计算器</h2>
-<p>点击币种可代入历史回撤，也可以输入自己的假设。金额仅在浏览器中计算。</p>
-<div class="links"><button type="button" data-dd="45.46">BTC 45.46%</button><button type="button" data-dd="51.45">ETH 51.45%</button><button type="button" data-dd="47.78">BNB 47.78%</button><button type="button" data-dd="50.31">DOGE 50.31%</button><button type="button" data-dd="30.71">四币组合 30.71%</button></div>
-<div class="fields"><label>账户高点 (USDT)<input type="number" required id="peak" value="10000" min="0.01" max="1000000000000" step="0.01"></label><label>回撤幅度 (%)<input type="number" required id="loss" value="45.46" min="0" max="100" step="any"></label></div>
-<output id="result" for="peak loss" aria-live="polite"></output>
-<noscript>请启用 JavaScript 使用计算器。</noscript>
-<p>例如，从 10,000 跌到 5,000 是回撤 50%。此后即使上涨 50%，也只有 7,500。要恢复到原高点，需要上涨 100%。计算时用损失金额除以回撤后余额。</p></section>
+<main class="wrap"><p class="edition">2026-12-14 · 使用指南</p><h1>比特币与以太坊策略收益怎么看？最大回撤和本金盈亏的区别</h1>
+<p>最大回撤衡量账户从此前高点到随后低点的最大跌幅。要看自己赚了还是亏了，还要比较当前权益和自己的入场本金。</p>
+<section><h2>回撤 50%，本金也亏了 50% 吗？</h2>
+<p>假设投入 1,000 USDT，期间没有追加或取出资金。账户先涨到 3,000，再回落到 1,500。从高点看回撤了 50%，相对最初的本金仍盈利 500 USDT，收益率为 50%。</p>
+<p>如果入场后账户直接从 1,000 降到 500 USDT，回撤同样是 50%，这时本金亏损了 50%。这两个例子仅用于说明计算口径。</p>
+<p>年度盈利也可能伴随年内下跌。要判断不同日期入场后会经历多大亏损，需要按各个入场日分别回测。单看盈利年份数量或全期最大回撤，无法得出这个结论。</p></section>
 <section><h2>比特币策略的累计收益率和年化收益率有什么区别？</h2>
 <p>在 2020 年 10 月 9 日至 2026 年 8 月 31 日的 3 倍杠杆模拟中，BTC 账户从 1,000 变为 32,990.48 USDT。扣除本金，再除以本金，得到全期累计收益率 3,199.05%。复合年化收益率 80.96% 是把这段增长折算为每年相同的复合增长速度。实际各年可能有盈有亏。</p></section>
 <section><h2>怎样比较两套数字货币量化策略？</h2>
 <ol><li>统一起止时间、杠杆、本金和合约类型。如果拿现货作对照，要单独标明。</li><li>核对成本。本次模拟已扣交易手续费，未计实际资金费、额外滑点、市场冲击和强平。</li><li>查看整个账户的变化。四币组合最大回撤 30.71% 来自同一时刻四个账户的权益之和，不能当作单币回撤。</li><li>了解策略是否用开发时没看过的行情测试过。重复跑出相同的历史结果，仍不能证明未来表现。</li></ol>
-</section><script>const peak=document.querySelector('#peak'), loss=document.querySelector('#loss'), result=document.querySelector('#result');
-const en=document.documentElement.lang==='en';
-function update(){
- const a=peak.valueAsNumber, d=loss.valueAsNumber;
- if(!peak.validity.valid||!loss.validity.valid||!Number.isFinite(a+d)){
- result.textContent=en?'Enter a positive peak up to 1 trillion and a drawdown from 0 to 100%.':'请输入 0 到 1 万亿之间的正数，回撤范围为 0% 至 100%。';return}
- const fmt=x=>x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
- const low=fmt(a*(100-d)/100);
- const gain=d===100?(en?'No balance left to recover without new funds.':'余额为零，无法仅靠剩余资金恢复。'):((en?'Gain needed to recover: ':'恢复到原高点需上涨 ')+fmt(100*d/(100-d))+'%');
- result.textContent=(en?'Balance after drawdown: ':'回撤后剩余 ')+low+' USDT · '+gain
-}
-for(const field of [peak,loss])field.addEventListener('input',update);
-for(const button of document.querySelectorAll('[data-dd]'))button.addEventListener('click',()=>{loss.value=button.dataset.dd;update()});
-update();</script>
+</section>
 <section><h2>相关资料</h2><div class="links"><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/">四币历史回测报告</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-trading-bot-coin-support/">20 币种对照</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/windows-crypto-paper-trading/">模拟交易指南</a></div></section></main></body></html>

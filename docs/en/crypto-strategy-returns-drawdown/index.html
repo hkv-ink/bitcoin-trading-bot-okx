@@ -1,35 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bitcoin and Ethereum strategy returns: drawdown and recovery calculator | MountAlpha</title><meta name="description" content="Calculate the balance after a drawdown and the gain needed to recover. Compare total and annualized returns using crypto backtest examples.">
+<title>Bitcoin and Ethereum strategy returns: drawdown vs. profit or loss | MountAlpha</title><meta name="description" content="Learn how entry timing affects profit and loss and how peak-to-trough drawdown differs from a return on initial capital.">
 <link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/"><link rel="alternate" hreflang="zh-CN" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/"><link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/">
 <link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/site.css"><link rel="icon" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">
-<style>button,input{font:inherit;color:inherit;border:1px solid #819b91;border-radius:.4rem;background:white;padding:.4rem}button,.check{cursor:pointer}button:hover,button:focus,.check{background:#eef4ef}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;margin:1rem 0}.fields input{display:block;width:100%}output,.check{display:block;padding:.8rem;margin-bottom:.6rem;border-radius:.5rem}output{background:#103e33;color:white;font-weight:650}output:empty{display:none}input{accent-color:#145848}td,th{padding:.5rem .24rem}h1{max-width:36ch}</style></head>
+<style>h1{max-width:36ch}</style></head>
 <body><header><div class="wrap"><a class="brand" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/"><img alt="" src="https://hkv-ink.github.io/bitcoin-trading-bot-okx/mark.svg">MountAlpha</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/">简体中文</a></div></header>
-<main class="wrap"><p class="edition">2026-12-14 · Practical guide</p><h1>Bitcoin and Ethereum strategy returns: drawdown and recovery calculator</h1>
-<p>Bitcoin and Ethereum strategies returned 80.96% and 110.45% annualized over the same historical period. If each account peaked at 10,000 USDT, how much would remain after its largest recorded drawdown?</p>
-<section id="calculator"><h2>Drawdown and recovery calculator</h2>
-<p>Select a historical drawdown or enter a scenario. All calculations run locally in your browser.</p>
-<div class="links"><button type="button" data-dd="45.46">BTC 45.46%</button><button type="button" data-dd="51.45">ETH 51.45%</button><button type="button" data-dd="47.78">BNB 47.78%</button><button type="button" data-dd="50.31">DOGE 50.31%</button><button type="button" data-dd="30.71">Portfolio 30.71%</button></div>
-<div class="fields"><label>Peak balance (USDT)<input type="number" required id="peak" value="10000" min="0.01" max="1000000000000" step="0.01"></label><label>Drawdown (%)<input type="number" required id="loss" value="45.46" min="0" max="100" step="any"></label></div>
-<output id="result" for="peak loss" aria-live="polite"></output>
-<noscript>Enable JavaScript to use the calculator.</noscript>
-<p>A drop from 10,000 to 5,000 is a 50% drawdown. A 50% gain then takes the balance to 7,500. Recovering the peak takes a 100% gain. Divide the amount lost by the remaining balance to find the required return.</p></section>
+<main class="wrap"><p class="edition">2026-12-14 · Practical guide</p><h1>Bitcoin and Ethereum strategy returns: drawdown vs. profit or loss</h1>
+<p>Maximum drawdown measures the largest decline from a previous account peak to a later low. To assess your own gain or loss, compare your balance with the capital you invested.</p>
+<section><h2>Does a 50% drawdown mean half your starting capital is gone?</h2>
+<p>Suppose you start with 1,000 USDT and make no further deposits or withdrawals. Your account rises to 3,000 and falls to 1,500. That is a 50% drawdown from the peak, yet you are still up 500 USDT, or 50% of your initial capital.</p>
+<p>If the account instead falls directly from 1,000 to 500 USDT, the same 50% drawdown leaves you down 50% on your initial capital. Both scenarios are illustrative.</p>
+<p>A profitable year can include significant declines. Measuring losses for different entry dates requires separate tests starting on those dates. Neither the count of profitable years nor the full-period maximum drawdown answers that question.</p></section>
 <section><h2>How do total and annualized Bitcoin returns differ?</h2>
 <p>From 9 October 2020 through 31 August 2026, the 3× BTC simulation grew from 1,000 to 32,990.48 USDT. Subtracting the starting balance and dividing by it gives a total return of 3,199.05%. The compound annual growth rate of 80.96% expresses the same change as a constant yearly rate. Individual years can still lose money.</p></section>
 <section><h2>How can you compare two crypto trading strategies?</h2>
 <ol><li>Align the dates, leverage, starting balances and contract type. A spot benchmark needs its own label.</li><li>Check costs. This simulation deducted trading fees but excluded actual funding, extra slippage, market impact and liquidation.</li><li>Compare the whole equity path. The four-account drawdown of 30.71% comes from balances summed at each timestamp. It cannot be assigned to a single coin.</li><li>Ask for results on data withheld during development. Repeating an earlier backtest does not establish future performance.</li></ol>
-</section><script>const peak=document.querySelector('#peak'), loss=document.querySelector('#loss'), result=document.querySelector('#result');
-const en=document.documentElement.lang==='en';
-function update(){
- const a=peak.valueAsNumber, d=loss.valueAsNumber;
- if(!peak.validity.valid||!loss.validity.valid||!Number.isFinite(a+d)){
- result.textContent=en?'Enter a positive peak up to 1 trillion and a drawdown from 0 to 100%.':'请输入 0 到 1 万亿之间的正数，回撤范围为 0% 至 100%。';return}
- const fmt=x=>x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
- const low=fmt(a*(100-d)/100);
- const gain=d===100?(en?'No balance left to recover without new funds.':'余额为零，无法仅靠剩余资金恢复。'):((en?'Gain needed to recover: ':'恢复到原高点需上涨 ')+fmt(100*d/(100-d))+'%');
- result.textContent=(en?'Balance after drawdown: ':'回撤后剩余 ')+low+' USDT · '+gain
-}
-for(const field of [peak,loss])field.addEventListener('input',update);
-for(const button of document.querySelectorAll('[data-dd]'))button.addEventListener('click',()=>{loss.value=button.dataset.dd;update()});
-update();</script>
+</section>
 <section><h2>Related resources</h2><div class="links"><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/">Four-asset backtest</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-trading-bot-coin-support/">20-coin guide</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/windows-crypto-paper-trading/">Paper trading guide</a></div></section></main></body></html>
