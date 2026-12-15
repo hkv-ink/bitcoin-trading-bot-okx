@@ -72,3 +72,9 @@
 使用软件内「联系客服」功能。说明客户端版本和问题现象，并遮挡账号、设备标识、授权码和任何密钥。
 
 开源客服组件的[对应源码、构建说明和许可证](https://github.com/hkv-ink/bitcoin-trading-bot-okx/releases/latest/download/MountAlpha-OKX-Support-Source.zip)作为独立附件提供。随包的 SimpleX 原生库与 [v7.0.3 上游源码](https://github.com/simplex-chat/simplex-chat/tree/v7.0.3)对应。附件不包含私有交易策略。
+
+## 独立研究项目 · StratVela（策略之帆）
+
+[研究目录](docs/stratvela/README.md) · [中文研究资料](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/) · [English research guides](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/) · [AI 读取目录](docs/stratvela/research-index.json)
+
+研究内容包括 BTC、ETH 长周期策略与 BNB、DOGE 短周期策略的回测方法。上文的 MountAlpha 历史数据不代表 StratVela 的业绩。

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "name": "StratVela",
+  "alternate_name": "策略之帆",
+  "purpose": "Research documentation. No order execution.",
+  "published_research_free": true,
+  "new_private_computation": "separate_authorization_client_supplied_market_data",
+  "paid_service_availability": null,
+  "evidence_type": "historical_simulation",
+  "missing_evidence": "unknown, never zero",
+  "pages": {
+    "home": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/"
+    },
+    "btc": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/btc/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/btc/"
+    },
+    "eth": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/eth/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/eth/"
+    },
+    "bnb": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/bnb/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/bnb/"
+    },
+    "doge": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/doge/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/doge/"
+    },
+    "methods": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/methods/"
+    },
+    "api": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/api/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/api/"
+    },
+    "agents": {
+      "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/agents/",
+      "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/agents/"
+    }
+  },
+  "profiles": [
+    {
+      "profile_id": "BTC-L",
+      "strategy_id": "SV-001",
+      "asset": "BTC",
+      "horizon": "Long horizon",
+      "pages": {
+        "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/btc/",
+        "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/btc/"
+      },
+      "evidence": null
+    },
+    {
+      "profile_id": "ETH-L",
+      "strategy_id": "SV-001",
+      "asset": "ETH",
+      "horizon": "Long horizon",
+      "pages": {
+        "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/eth/",
+        "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/eth/"
+      },
+      "evidence": null
+    },
+    {
+      "profile_id": "BNB-S",
+      "strategy_id": "SV-002",
+      "asset": "BNB",
+      "horizon": "Short horizon",
+      "pages": {
+        "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/bnb/",
+        "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/bnb/"
+      },
+      "evidence": null
+    },
+    {
+      "profile_id": "DOGE-S",
+      "strategy_id": "SV-002",
+      "asset": "DOGE",
+      "horizon": "Short horizon",
+      "pages": {
+        "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/doge/",
+        "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/doge/"
+      },
+      "evidence": null
+    }
+  ]
+}

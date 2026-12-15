@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>量化策略回测方法｜收益、回撤、成本与样本外检验｜策略之帆 StratVela</title><meta name="description" content="先确认版本、市场和统计区间，再比较手续费、滑点、资金费、杠杆和最大回撤。这里给出一套回测报告复核顺序。">
+<meta property="og:type" content="website"><meta property="og:title" content="量化策略回测方法｜收益、回撤、成本与样本外检验｜策略之帆 StratVela"><meta property="og:description" content="先确认版本、市场和统计区间，再比较手续费、滑点、资金费、杠杆和最大回撤。这里给出一套回测报告复核顺序。">
+<link rel="alternate" type="application/json" title="StratVela research index" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/research-index.json">
+<link rel="canonical" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/"><meta property="og:url" content="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/"><link rel="alternate" hreflang="zh" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/"><link rel="alternate" hreflang="en" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/methods/"><link rel="alternate" hreflang="x-default" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/methods/"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/",
+  "name": "量化策略回测方法｜收益、回撤、成本与样本外检验｜策略之帆 StratVela",
+  "inLanguage": "zh",
+  "description": "先确认版本、市场和统计区间，再比较手续费、滑点、资金费、杠杆和最大回撤。这里给出一套回测报告复核顺序。",
+  "about": {
+    "@type": "Thing",
+    "name": "StratVela",
+    "alternateName": "策略之帆"
+  }
+}</script><link rel="stylesheet" href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/style.css"></head>
+<body><header><nav><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/"><svg width="27" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 23L18 2L15 23Z" fill="#6bd4c1"/><path d="M19 8L29 23H18Z" fill="#fff"/><path d="M1 26H30L25 30H6Z" fill="#6bd4c1"/></svg><b>StratVela</b></a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/methods/" lang="en">English</a></nav></header><main><div class="rule"><div class="k">策略之帆   /   研究手册</div><h1>四个币种的回测怎样才可比？</h1><p class="intro">先确认版本、市场和统计区间，再比较手续费、滑点、资金费、杠杆和最大回撤。这里给出一套回测报告复核顺序。</p></div><div class="reading"><article><h2>01　分别回答两个问题</h2><p>问“这个配置经历过哪些行情”，读单币完整历史。问“同一段行情下表现如何”，取共同区间。起始取各下界最晚者，截止取各上界最早者。若两者没有交集，就不能做同期比较。</p></article><article><h2>02　确认收益和回撤的口径</h2><p>没有外部出入金时，累计收益率等于期末净值除以期初净值再减一。最大回撤取各时点从此前最高净值下降的最大比例，按正幅度列出。报告应注明估值频率，日末采样可能漏掉日内低点。</p></article><article><h2>03　逐项检查成本和杠杆</h2><p>分别记录手续费、滑点、资金费是否计入。缺失的假设写“未披露”，不能按零处理。杠杆不同时还要看仓位、保证金和清算假设，不能把一倍结果简单乘三。</p></article><article><h2>04　保留样本外检验的边界</h2><p>记录策略定版时间、数据版本和参与调参的区间。已用于选参数的历史不能再当成完全未见样本。如果反复试了多组参数，也要说明筛选过程。历史模拟无法证明未来成交或收益。</p></article></div><div class="links"><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/">策略之帆研究目录 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/btc/">比特币回撤与恢复 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/eth/">以太坊与买入持有 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/bnb/">BNB 交易成本 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/doge/">狗狗币回测起点 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/api/">私有策略计算与授权 →</a><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/agents/">AI 读取与引用 →</a></div></main><footer><div>策略之帆 · 仅供研究。回测属于历史模拟，不能代表实盘表现或未来收益。<br><a href="https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/research-index.json">机器可读研究目录 · JSON</a></div></footer></body></html>
