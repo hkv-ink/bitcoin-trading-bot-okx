@@ -1,4 +1,8 @@
-# 欧易 OKX 比特币自动交易软件（Windows 中文版）— MountAlpha 阿尔法峰
+# 欧易 OKX 比特币自动交易软件｜免费语音信号提醒｜MountAlpha 阿尔法峰
+
+**模拟账户可免费体验 BTC、ETH 开仓和平仓语音信号提醒。** 模拟无需交易所密钥，不会实际下单。实盘交易需另行授权。
+
+[Windows 版下载与安装指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/)
 
 **MountAlpha OKX Edition** 是面向 OKX 欧易 USDT 永续合约的 Windows 中文自动交易软件，支持比特币（BTC）和以太坊（ETH）。客户端包含模拟账户、独立实盘控制、持仓与订单记录，以及加密客服和文件传输。
 
