@@ -1,8 +1,8 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "name": "StratVela",
   "alternate_name": "策略之帆",
-  "purpose": "Research documentation. No order execution.",
+  "purpose": "Free StratVela historical simulations and methods, with references to the separate trading signals and backtesting API.",
   "published_research_free": true,
   "new_private_computation": "separate_authorization_client_supplied_market_data",
   "paid_service_availability": null,
@@ -52,7 +52,20 @@
         "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/btc/",
         "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/btc/"
       },
-      "evidence": null
+      "evidence": {
+        "profile": "BTC-L",
+        "return_pct": 3199.05,
+        "cagr_pct": 80.96,
+        "max_mtm_drawdown_pct": 45.46,
+        "closed_trades": 565,
+        "win_rate_pct": 44.42,
+        "ending_usdt": 32990.48,
+        "fees_usdt": 18025.56,
+        "source": "https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md",
+        "period": "full",
+        "version": "e07261bc21ef5f43a82f02c3dab2b24aaf8923a7"
+      },
+      "decision_minutes": 30
     },
     {
       "profile_id": "ETH-L",
@@ -63,7 +76,20 @@
         "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/eth/",
         "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/eth/"
       },
-      "evidence": null
+      "evidence": {
+        "profile": "ETH-L",
+        "return_pct": 7932.9,
+        "cagr_pct": 110.45,
+        "max_mtm_drawdown_pct": 51.45,
+        "closed_trades": 571,
+        "win_rate_pct": 43.08,
+        "ending_usdt": 80329.03,
+        "fees_usdt": 20197.92,
+        "source": "https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md",
+        "period": "full",
+        "version": "e07261bc21ef5f43a82f02c3dab2b24aaf8923a7"
+      },
+      "decision_minutes": 30
     },
     {
       "profile_id": "BNB-S",
@@ -74,7 +100,20 @@
         "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/bnb/",
         "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/bnb/"
       },
-      "evidence": null
+      "evidence": {
+        "profile": "BNB-S",
+        "return_pct": 3747.9,
+        "cagr_pct": 85.75,
+        "max_mtm_drawdown_pct": 47.78,
+        "closed_trades": 863,
+        "win_rate_pct": 42.87,
+        "ending_usdt": 38479.05,
+        "fees_usdt": 42538.88,
+        "source": "https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md",
+        "period": "full",
+        "version": "e07261bc21ef5f43a82f02c3dab2b24aaf8923a7"
+      },
+      "decision_minutes": 15
     },
     {
       "profile_id": "DOGE-S",
@@ -85,7 +124,52 @@
         "zh": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/doge/",
         "en": "https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/doge/"
       },
-      "evidence": null
+      "evidence": {
+        "profile": "DOGE-S",
+        "return_pct": 9743.22,
+        "cagr_pct": 117.83,
+        "max_mtm_drawdown_pct": 50.31,
+        "closed_trades": 693,
+        "win_rate_pct": 44.01,
+        "ending_usdt": 98432.25,
+        "fees_usdt": 69981.51,
+        "source": "https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md",
+        "period": "full",
+        "version": "e07261bc21ef5f43a82f02c3dab2b24aaf8923a7"
+      },
+      "decision_minutes": 15
     }
-  ]
+  ],
+  "documentation": "https://github.com/hkv-ink/StratVela",
+  "agent_guide": "https://raw.githubusercontent.com/hkv-ink/StratVela/main/agent-guide.json",
+  "paid_service_check": "Availability is not asserted by this research snapshot. Read live_offers in the agent guide. Discovery never authorizes payment.",
+  "report": {
+    "revision": "e07261bc21ef5f43a82f02c3dab2b24aaf8923a7",
+    "source": "https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md",
+    "aggregates": "https://raw.githubusercontent.com/hkv-ink/StratVela/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/performance.csv",
+    "start_utc": "2020-10-09T00:00:00Z",
+    "end_exclusive_utc": "2026-09-01T00:00:00Z",
+    "leverage": 3,
+    "initial_usdt_per_profile": 1000,
+    "portfolio": "Independent accounts, no rebalancing or shared margin. Maximum drawdown uses time-aligned mark-to-market equity.",
+    "fees_included": true,
+    "excluded": [
+      "funding",
+      "additional slippage",
+      "market impact",
+      "exchange liquidation"
+    ],
+    "percent_unit": "1 means 1 percent. Positive drawdown magnitude.",
+    "warning": "Continuous historical simulation, not live returns or the rolling 120-day signal window."
+  },
+  "portfolio_evidence": {
+    "profile": "portfolio",
+    "return_pct": 6155.77,
+    "cagr_pct": 101.71,
+    "max_mtm_drawdown_pct": 30.71,
+    "closed_trades": 2692,
+    "win_rate_pct": 43.54,
+    "ending_usdt": 250230.81,
+    "fees_usdt": 150743.88
+  }
 }

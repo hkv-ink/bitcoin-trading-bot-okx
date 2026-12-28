@@ -13,6 +13,8 @@ StratVela studies two quantitative crypto strategies. SV-001 covers longer horiz
 | SV-002 · BNB-S | [币安币换手与手续费](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/bnb/) | [BNB turnover and fees](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/bnb/) |
 | SV-002 · DOGE-S | [狗狗币回测起点](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/doge/) | [Dogecoin backtest timing](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/doge/) |
 
+[四币历史模拟与风险 / Simulation and risk](https://github.com/hkv-ink/StratVela/blob/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/RESEARCH.md) · [完整汇总 CSV / All periods](https://raw.githubusercontent.com/hkv-ink/StratVela/e07261bc21ef5f43a82f02c3dab2b24aaf8923a7/performance.csv) · [交易信号与回测接口 / Trading signals and backtesting API](https://github.com/hkv-ink/StratVela/blob/main/API.md#signal-api) · [AI 接入 / Agent guide](https://raw.githubusercontent.com/hkv-ink/StratVela/main/agent-guide.json)
+
 ## 检查报告与引用 / Review and citation
 
 - [回测方法](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/methods/) · [Backtesting methods](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/methods/)
