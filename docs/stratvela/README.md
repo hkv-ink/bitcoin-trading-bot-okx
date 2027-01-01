@@ -1,5 +1,9 @@
 # 策略之帆 StratVela | 交易信号 API 与历史回测
 
+[免费模拟体验](https://stratvela.net/demo) · [Python 接入](https://stratvela.net/python-signals) · [AI 购买与授权](https://stratvela.net/x402) · [组合研究](https://stratvela.net/portfolio-study)
+
+[Paper demo](https://stratvela.net/demo-en) · [Python guide](https://stratvela.net/python-signals-en) · [x402 and Base USDC](https://stratvela.net/x402-en) · [Portfolio study](https://stratvela.net/portfolio-study-en)
+
 [策略之帆官网](https://stratvela.net/) · [交易软件接入示例](https://stratvela.net/signals) · [四币月度收益和最大回撤](https://stratvela.net/research#capital)
 
 策略之帆为自动交易软件和 AI 智能体提供收盘交易信号。提交自己已收盘的 15 分钟 K 线，按币种获取入场、持有或空仓状态、离场方向和有效期。也可以用自己的历史行情回测。SV-001 对比特币和以太坊每 30 分钟决策，SV-002 对 BNB 和狗狗币每 15 分钟决策。
