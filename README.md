@@ -79,6 +79,8 @@
 
 ## 独立研究项目 · StratVela（策略之帆）
 
+[策略之帆免费模拟体验](https://stratvela.net/demo) · [Python 接入交易信号](https://stratvela.net/python-signals) · [四币组合及亏损月份](https://stratvela.net/portfolio-study)
+
 [研究目录](docs/stratvela/README.md) · [中文研究资料](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/zh/) · [English research guides](https://hkv-ink.github.io/bitcoin-trading-bot-okx/stratvela/en/) · [AI 读取目录](docs/stratvela/research-index.json)
 
 研究内容包括 BTC、ETH 长周期策略与 BNB、DOGE 短周期策略的回测方法。上文的 MountAlpha 历史数据不代表 StratVela 的业绩。
